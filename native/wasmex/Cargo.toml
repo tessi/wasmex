@@ -22,4 +22,4 @@ wasmtime = "51.0.0"
 wasmtime-wasi = "51.0.0"
 wasmtime-wasi-http = { version = "51.0.0", default-features = false, features = ["default-send-request", "p2"] }
 wat = "1.263.0"
-wit-parser = "0.263.0"
+wit-parser = "0.264.0"
